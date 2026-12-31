@@ -2,20 +2,14 @@
 
 ## About me
 
-Backend寄りのソフトウェアエンジニア。
+普段はバックエンド寄りのエンジニア。
 
-業務システムの開発を中心に、複雑な仕様を読み解き、堅実な設計と実装につなげることを大切にしています。  
-個人開発では、日常や開発環境の小さな不便を技術で解消する仕組みを作っています。
+ちょっと不便なものがあると、「自分で作ったほうが早くない？」と思って、気づけば何か作っています。  
+仕組みを理解するのも、自分好みに作り変えるのも好きです。
 
 ## Tech Stack
 
-[![Tech stack: Java, C#, Python, TypeScript, MySQL, PostgreSQL, .NET, Astro, Cloudflare](https://skillicons.dev/icons?i=java,cs,py,ts,mysql,postgres,dotnet,astro,cloudflare&perline=9)](https://skillicons.dev)
-
-| Area | Technologies |
-| :--- | :--- |
-| Backend | Java · C# · Python · SQL |
-| Web | TypeScript · Astro · Cloudflare |
-| Desktop | .NET · WPF |
+<img src="./assets/tech-stack.svg" alt="Languages: Java, C#, Python, TypeScript, SQL. Platforms: .NET, WPF, Astro, Cloudflare. Databases: MySQL, PostgreSQL." width="100%">
 
 ## What I build
 
