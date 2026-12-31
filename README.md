@@ -1,40 +1,21 @@
-# 👻 I'm n1sp 👻
-### Back-end–leaning full-stack by title, legacy C#/VB/VBA troubleshooter by day, modern tech & front-end learner by night. 
+# n1sp.
 
----
-<table>
-<tr>
-<td width="50%" valign="top">
+**Software Engineer / Backend & System Design**
 
-## 🛠 Main Skills
-- Java / C#
-- Python (simple scripts, web scraping)
-- JavaScript / React / Next.js (in progress)
-- Databases (Oracle / PostgreSQL / MySQL)
+業務システムの開発に携わっています。既存の仕組みを理解し、よりよい設計と実装につなげることが好きです。
 
+個人開発では、日常の不便を解消するツールや、開発環境を快適にする仕組みを作っています。
 
-## 📊 Stats
+## Tech Stack
 
-![](https://raw.githubusercontent.com/n1sp/n1sp/main/profile-summary-card-output/monokai/0-profile-details.svg)
-![](https://raw.githubusercontent.com/n1sp/n1sp/main/profile-summary-card-output/monokai/1-repos-per-language.svg)
-![](https://raw.githubusercontent.com/n1sp/n1sp/main/profile-summary-card-output/monokai/2-most-commit-language.svg)
-![](https://raw.githubusercontent.com/n1sp/n1sp/main/profile-summary-card-output/monokai/3-stats.svg)
-![](https://raw.githubusercontent.com/n1sp/n1sp/main/profile-summary-card-output/monokai/4-productive-time.svg)
+Java · C# · Python · TypeScript · SQL
 
+## Interests
 
+- ソフトウェア設計・アーキテクチャ
+- 開発プロセスの自動化・AI活用
+- Webアプリ・Windowsツール・自宅インフラ
 
-![](./profile-3d-contrib/profile-night-rainbow.svg)
+## Blog
 
-[![My Skills](https://skillicons.dev/icons?i=java,cs,py,ts,js,react,nextjs&perline=10)](https://skillicons.dev)
-
----
-
-## ⭐ ピン留めリポジトリ
-Comming Soon ...
-
----
-
-## 🚀 Try it now
-Comming Soon ...
-
----
+[n1sp. — 技術ブログ](https://n1sp-tech-blog.pages.dev/)
