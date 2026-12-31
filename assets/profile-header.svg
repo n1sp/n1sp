@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">n1sp. — Software Engineer</title>
+  <desc id="desc">Backend, system design and automation on a graphite and blue typographic banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#151d2b"/>
+      <stop offset="1" stop-color="#090e16"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#9cc9ff"/>
+      <stop offset="1" stop-color="#436dbe"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#92a8c9" stroke-opacity=".08"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="240" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="240" fill="url(#bg)"/>
+    <rect x="560" width="440" height="240" fill="url(#grid)"/>
+    <path d="M640 240L880 0H1000L760 240Z" fill="#89b4ef" fill-opacity=".035"/>
+    <path d="M762 240L1002 0" stroke="#779ed8" stroke-opacity=".2" stroke-width="1"/>
+    <g fill="none" stroke="#719be5" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M813 35L906 89V161L813 215L720 161V89Z" opacity=".36"/>
+      <path d="M813 35V107L906 161M720 89L813 143L906 89M813 143V215" opacity=".36"/>
+      <path d="M813 63L877 100V150L813 187L749 150V100Z" opacity=".66"/>
+      <path d="M813 63V125L877 150M749 100L813 137L877 100M813 137V187" opacity=".66"/>
+      <path d="M813 97L837 111V139L813 153L789 139V111Z" stroke="#abd2ff" stroke-width="2"/>
+    </g>
+    <g fill="#a7cbff"><circle cx="813" cy="63" r="3"/><circle cx="877" cy="100" r="2.5"/><circle cx="749" cy="150" r="2.5"/></g>
+    <rect x="39" y="43" width="3" height="153" rx="1.5" fill="url(#accent)"/>
+    <g font-family="'Segoe UI',Arial,sans-serif">
+      <text x="64" y="65" font-size="13" font-weight="600" letter-spacing="3" fill="#a6b8d2">SOFTWARE ENGINEER</text>
+      <text x="60" y="140" font-size="78" font-weight="700" letter-spacing="-4" fill="#f2f6fd">n1sp<tspan fill="#8cbaff">.</tspan></text>
+      <text x="65" y="179" font-size="20" font-weight="400" fill="#aec0d9">Backend / System Design / Automation</text>
+    </g>
+    <rect x=".5" y=".5" width="999" height="239" rx="13.5" fill="none" stroke="#38465d"/>
+  </g>
+</svg>
